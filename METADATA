@@ -5,11 +5,12 @@ third_party {
     type: HOMEPAGE
     value: "https://github.com/google/piex"
   }
-  url {
-    type: GIT
-    value: "https://github.com/google/piex/"
+  identifier {
+    type: "Git"
+    value: "https://github.com/google/piex.git"
+    version: "f1e15dd837c04347504149f71db67a78fbeddc73"
+    closest_version: "v0.27"
   }
-  version: "v0.27"
   license_type: NOTICE
   last_upgrade_date {
     year: 2022
